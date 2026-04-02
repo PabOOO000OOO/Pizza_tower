@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  text-decoration: none;
+}
+.highlight {
+    width: auto; 
+    padding-top: 2%;  
+    padding-bottom: 5%;   
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 16px;
+    }
+.actia {padding: 2rem;}
+.actia:nth-child(1) {
+    background: linear-gradient(to bottom right, red, yellow);
+    border: 2px solid black;
+    margin: auto;
+}
+.actia:nth-child(2) {
+    background: linear-gradient(to bottom right, red, yellow);
+    border: 2px solid black;
+    margin: auto;
+}
+
+.head { font-size: 2em;
+    background-color: rgb(250, 38, 23);
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 450px;
+}
+.Nazva {
+    text-align: left;
+}
+.telephone {
+    color:rgb(0, 0, 0);
+    font-size: 2em;
+    text-align: right;
+}
+.telephone:hover{
+    color: yellow;
+}
+main {color: rgb(251, 255, 0);}
+body {background-color: orange;}
+img {
+    width: 500px;
+    border: 2px solid black;
+}
+.card{
+    background-color: rgb(255, 106, 0);
+    display: block;
+    width: 95%;
+    height: 40%;
+    border: 10px double black;
+    margin: auto;
+}
+a {
+    color:yellow
+}
+a:hover {
+    color: rgb(255, 255, 255);
+}
+.actia_a {
+    color:rgb(0, 0, 0)
+}
+.actia_a:hover {
+    color: yellow;
+}
+.info {
+    padding: 5px;
+}
+.spis{
+    text-align: center;
+    margin: auto;
+    font-size: xx-large;
+    border: 2px solid black;
+    display: block;
+    width: 40%;
+    background-color: rgb(247, 199, 69);
+}
+.li1 {
+    color: red;
+    text-shadow:
+    -1px -1px 0 yellow,
+    1px -1px 0 yellow,
+    -1px 1px 0 yellow,
+    1px 1px 0 yellow;;
+}
+.li2 {
+    color: yellow;
+    text-shadow:
+    -1px -1px 0 red,
+    1px -1px 0 red,
+    -1px 1px 0 red,
+    1px 1px 0 red;;
+}
